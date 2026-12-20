@@ -1,0 +1,245 @@
+{
+  "neo4j": {
+    "uri": "bolt://localhost:7687",
+    "server": "neo4j-community-4.4.44"
+  },
+  "per_document": [
+    {
+      "filename": "apple_10k_2024_properties.txt",
+      "rule_candidates": 0,
+      "semantic_status": "OK",
+      "semantic_candidates": 3,
+      "accepted": 3,
+      "rejected": 0,
+      "matches_record_exactly": true,
+      "rejection_reasons": []
+    },
+    {
+      "filename": "apple_10k_2024_cybersecurity.txt",
+      "rule_candidates": 0,
+      "semantic_status": "OK",
+      "semantic_candidates": 5,
+      "accepted": 4,
+      "rejected": 1,
+      "matches_record_exactly": true,
+      "rejection_reasons": [
+        "RejectionReason.UNVERIFIABLE_SOURCE_SPAN"
+      ]
+    },
+    {
+      "filename": "apple_10k_2024_talent_risk.txt",
+      "rule_candidates": 0,
+      "semantic_status": "OK",
+      "semantic_candidates": 4,
+      "accepted": 1,
+      "rejected": 3,
+      "matches_record_exactly": true,
+      "rejection_reasons": [
+        "RejectionReason.SUBJECT_EQUALS_OBJECT",
+        "RejectionReason.SUBJECT_EQUALS_OBJECT",
+        "RejectionReason.SUBJECT_EQUALS_OBJECT"
+      ]
+    },
+    {
+      "filename": "tenet_10k_incorporation.txt",
+      "rule_candidates": 0,
+      "semantic_status": "OK",
+      "semantic_candidates": 2,
+      "accepted": 2,
+      "rejected": 0,
+      "matches_record_exactly": true,
+      "rejection_reasons": []
+    },
+    {
+      "filename": "ict_8k_cfo_appointment.txt",
+      "rule_candidates": 0,
+      "semantic_status": "OK",
+      "semantic_candidates": 2,
+      "accepted": 2,
+      "rejected": 0,
+      "matches_record_exactly": true,
+      "rejection_reasons": []
+    },
+    {
+      "filename": "8x8_8k_cfo_appointment.txt",
+      "rule_candidates": 0,
+      "semantic_status": "OK",
+      "semantic_candidates": 2,
+      "accepted": 2,
+      "rejected": 0,
+      "matches_record_exactly": true,
+      "rejection_reasons": []
+    },
+    {
+      "filename": "msft_def14a_thompson_ceo.txt",
+      "rule_candidates": 1,
+      "semantic_status": "OK",
+      "semantic_candidates": 1,
+      "accepted": 2,
+      "rejected": 0,
+      "matches_record_exactly": true,
+      "rejection_reasons": []
+    },
+    {
+      "filename": "msft_def14a_thompson_ceo_verbatim_compound.txt",
+      "rule_candidates": 1,
+      "semantic_status": "OK",
+      "semantic_candidates": 2,
+      "accepted": 3,
+      "rejected": 0,
+      "matches_record_exactly": true,
+      "rejection_reasons": []
+    }
+  ],
+  "totals": {
+    "facts_in": 19,
+    "stage2": 19,
+    "stage3": 0,
+    "stage4": 0,
+    "stage5": 0
+  },
+  "graph_after_first_run": [
+    {
+      "facts": 19
+    }
+  ],
+  "stage6_first_run": {
+    "facts_written": 19,
+    "sources_written": 8,
+    "contradictions_written": 0,
+    "authority_assessments_written": 0,
+    "resolutions_written": 0,
+    "status": "COMMITTED"
+  },
+  "stage6_second_run": {
+    "facts_written": 19,
+    "sources_written": 8,
+    "contradictions_written": 0,
+    "authority_assessments_written": 0,
+    "resolutions_written": 0,
+    "status": "COMMITTED"
+  },
+  "graph_counts": [
+    {
+      "facts": 19,
+      "sources": 8,
+      "rels": 19
+    }
+  ],
+  "sample_edges": [
+    {
+      "subject": "David Stoll",
+      "predicate": "replacing",
+      "object": "chief financial officer of 8x8, Inc.",
+      "source": "8x8_8k_cfo_appointment.txt"
+    },
+    {
+      "subject": "James Sullivan",
+      "predicate": "was appointed Chief Financial Officer of",
+      "object": "8x8, Inc.",
+      "source": "8x8_8k_cfo_appointment.txt"
+    },
+    {
+      "subject": "The Company's Head of Corporate Information Security",
+      "predicate": "has gained",
+      "object": "over 25 years of experience in the cybersecurity industry",
+      "source": "apple_10k_2024_cybersecurity.txt"
+    },
+    {
+      "subject": "The Company's Head of Corporate Information Security",
+      "predicate": "has served in",
+      "object": "leadership positions at other large technology companies",
+      "source": "apple_10k_2024_cybersecurity.txt"
+    },
+    {
+      "subject": "The Company's Head of Corporate Information Security",
+      "predicate": "has led",
+      "object": "the Company's Information Security team",
+      "source": "apple_10k_2024_cybersecurity.txt"
+    },
+    {
+      "subject": "The Company's Head of Corporate Information Security",
+      "predicate": "has",
+      "object": "extensive knowledge and skills",
+      "source": "apple_10k_2024_cybersecurity.txt"
+    },
+    {
+      "subject": "The Company",
+      "predicate": "are in good operating condition and are suitable for the conduct of its business",
+      "object": "its existing facilities and equipment",
+      "source": "apple_10k_2024_properties.txt"
+    },
+    {
+      "subject": "The Company",
+      "predicate": "is located in",
+      "object": "Cupertino, California",
+      "source": "apple_10k_2024_properties.txt"
+    },
+    {
+      "subject": "The Company",
+      "predicate": "owned or leased facilities and land for corporate functions, R&D, data centers, retail and other purposes",
+      "object": "locations throughout the U.S. and in various places outside the U.S.",
+      "source": "apple_10k_2024_properties.txt"
+    },
+    {
+      "subject": "experienced personnel",
+      "predicate": "are located in",
+      "object": "Silicon Valley",
+      "source": "apple_10k_2024_talent_risk.txt"
+    },
+    {
+      "subject": "Richard Ransom",
+      "predicate": "continues as President of",
+      "object": "the Company",
+      "source": "ict_8k_cfo_appointment.txt"
+    },
+    {
+      "subject": "Ryan LeBon",
+      "predicate": "was appointed Chief Financial Officer of",
+      "object": "the Company",
+      "source": "ict_8k_cfo_appointment.txt"
+    },
+    {
+      "subject": "Mr. Thompson",
+      "predicate": "is the chief executive officer of",
+      "object": "Virtual Instruments",
+      "source": "msft_def14a_thompson_ceo.txt"
+    },
+    {
+      "subject": "Mr. Thompson",
+      "predicate": "is the chief executive officer of",
+      "object": "Virtual Instruments",
+      "source": "msft_def14a_thompson_ceo.txt"
+    },
+    {
+      "subject": "Mr. Thompson",
+      "predicate": "has a less-than-10% beneficial interest in",
+      "object": "Virtual Instruments",
+      "source": "msft_def14a_thompson_ceo_verbatim_compound.txt"
+    },
+    {
+      "subject": "Mr. Thompson",
+      "predicate": "is the chief executive officer of",
+      "object": "and has a less-than-10% beneficial interest in Virtual Instruments",
+      "source": "msft_def14a_thompson_ceo_verbatim_compound.txt"
+    },
+    {
+      "subject": "Mr. Thompson",
+      "predicate": "is the chief executive officer of",
+      "object": "Virtual Instruments",
+      "source": "msft_def14a_thompson_ceo_verbatim_compound.txt"
+    },
+    {
+      "subject": "Tenet Healthcare Corporation",
+      "predicate": "was incorporated in",
+      "object": "the State of Nevada",
+      "source": "tenet_10k_incorporation.txt"
+    },
+    {
+      "subject": "Tenet Healthcare Corporation",
+      "predicate": "file",
+      "object": "annual, quarterly and current reports, proxy statements and other documents",
+      "source": "tenet_10k_incorporation.txt"
+    }
+  ]
+}
