@@ -1,0 +1,408 @@
+{
+  "frozen_record": "verification/results/step13_edgar_hybrid_pass_record.json",
+  "ground_truth_claims": 7,
+  "per_document": [
+    {
+      "doc": "apple_10k_2024_properties.txt",
+      "rule_facts": 0,
+      "semantic_facts": 3,
+      "rejections": 0
+    },
+    {
+      "doc": "apple_10k_2024_cybersecurity.txt",
+      "rule_facts": 0,
+      "semantic_facts": 4,
+      "rejections": 1
+    },
+    {
+      "doc": "apple_10k_2024_talent_risk.txt",
+      "rule_facts": 0,
+      "semantic_facts": 1,
+      "rejections": 3
+    },
+    {
+      "doc": "tenet_10k_incorporation.txt",
+      "rule_facts": 0,
+      "semantic_facts": 2,
+      "rejections": 0
+    },
+    {
+      "doc": "ict_8k_cfo_appointment.txt",
+      "rule_facts": 0,
+      "semantic_facts": 2,
+      "rejections": 0
+    },
+    {
+      "doc": "8x8_8k_cfo_appointment.txt",
+      "rule_facts": 0,
+      "semantic_facts": 2,
+      "rejections": 0
+    },
+    {
+      "doc": "msft_def14a_thompson_ceo.txt",
+      "rule_facts": 1,
+      "semantic_facts": 1,
+      "rejections": 0
+    },
+    {
+      "doc": "msft_def14a_thompson_ceo_verbatim_compound.txt",
+      "rule_facts": 1,
+      "semantic_facts": 2,
+      "rejections": 0
+    }
+  ],
+  "fact_classification": [
+    {
+      "doc": "msft_def14a_thompson_ceo.txt",
+      "origin": "RULE",
+      "subject": "Mr. Thompson",
+      "predicate": "is the chief executive officer of",
+      "object": "Virtual Instruments",
+      "fact_id": "50fc57d0-0c1a-4e1b-97d5-68bd210a8c3a",
+      "category": "TP",
+      "gt_id": "GT6",
+      "reason": "all scored fields match"
+    },
+    {
+      "doc": "msft_def14a_thompson_ceo_verbatim_compound.txt",
+      "origin": "RULE",
+      "subject": "Mr. Thompson",
+      "predicate": "is the chief executive officer of",
+      "object": "and has a less-than-10% beneficial interest in Virtual Instruments",
+      "fact_id": "9930312d-1e46-4fa4-bc13-cc8fc0757d91",
+      "category": "TP-with-field-error",
+      "gt_id": "GT7",
+      "reason": "object mismatch: 'and has a less-than-10% beneficial interest in Virtual Instruments' != ['Virtual Instruments']"
+    },
+    {
+      "doc": "apple_10k_2024_properties.txt",
+      "origin": "SEMANTIC",
+      "subject": "The Company",
+      "predicate": "is located in",
+      "object": "Cupertino, California",
+      "fact_id": "2000ca0a-37c7-40f6-875f-215b9098c3bb",
+      "category": "TP",
+      "gt_id": "GT1",
+      "reason": "all scored fields match"
+    },
+    {
+      "doc": "apple_10k_2024_properties.txt",
+      "origin": "SEMANTIC",
+      "subject": "The Company",
+      "predicate": "owned or leased facilities and land for corporate functions, R&D, data centers, retail and other purposes",
+      "object": "locations throughout the U.S. and in various places outside the U.S.",
+      "fact_id": "f98c14cd-8950-40aa-a997-f46598b831e5",
+      "category": "OUT_OF_SCOPE",
+      "gt_id": null,
+      "reason": "true, source-grounded, not one of the 3 tracked claim types"
+    },
+    {
+      "doc": "apple_10k_2024_properties.txt",
+      "origin": "SEMANTIC",
+      "subject": "The Company",
+      "predicate": "are in good operating condition and are suitable for the conduct of its business",
+      "object": "its existing facilities and equipment",
+      "fact_id": "d12ac9af-5d59-4ddc-a68e-b5f3aeb2a052",
+      "category": "OUT_OF_SCOPE",
+      "gt_id": null,
+      "reason": "true, source-grounded, not one of the 3 tracked claim types"
+    },
+    {
+      "doc": "apple_10k_2024_cybersecurity.txt",
+      "origin": "SEMANTIC",
+      "subject": "The Company's Head of Corporate Information Security",
+      "predicate": "has",
+      "object": "extensive knowledge and skills",
+      "fact_id": "fc41512a-1405-459d-bf12-55a04a434c0c",
+      "category": "OUT_OF_SCOPE",
+      "gt_id": null,
+      "reason": "true, source-grounded, not one of the 3 tracked claim types"
+    },
+    {
+      "doc": "apple_10k_2024_cybersecurity.txt",
+      "origin": "SEMANTIC",
+      "subject": "The Company's Head of Corporate Information Security",
+      "predicate": "has gained",
+      "object": "over 25 years of experience in the cybersecurity industry",
+      "fact_id": "66e2a214-6304-4987-9f78-dbfa626d7fb2",
+      "category": "OUT_OF_SCOPE",
+      "gt_id": null,
+      "reason": "true, source-grounded, not one of the 3 tracked claim types"
+    },
+    {
+      "doc": "apple_10k_2024_cybersecurity.txt",
+      "origin": "SEMANTIC",
+      "subject": "The Company's Head of Corporate Information Security",
+      "predicate": "has served in",
+      "object": "leadership positions at other large technology companies",
+      "fact_id": "f226dddd-92d4-4357-aa92-ee4d5a279bc3",
+      "category": "OUT_OF_SCOPE",
+      "gt_id": null,
+      "reason": "true, source-grounded, not one of the 3 tracked claim types"
+    },
+    {
+      "doc": "apple_10k_2024_cybersecurity.txt",
+      "origin": "SEMANTIC",
+      "subject": "The Company's Head of Corporate Information Security",
+      "predicate": "has led",
+      "object": "the Company's Information Security team",
+      "fact_id": "df51e994-1252-486f-a275-dbb4b863ee74",
+      "category": "OUT_OF_SCOPE",
+      "gt_id": null,
+      "reason": "true, source-grounded, not one of the 3 tracked claim types"
+    },
+    {
+      "doc": "apple_10k_2024_talent_risk.txt",
+      "origin": "SEMANTIC",
+      "subject": "experienced personnel",
+      "predicate": "are located in",
+      "object": "Silicon Valley",
+      "fact_id": "9d048746-41d8-4faf-ac9f-d30fce619328",
+      "category": "OUT_OF_SCOPE",
+      "gt_id": null,
+      "reason": "true, source-grounded, not one of the 3 tracked claim types"
+    },
+    {
+      "doc": "tenet_10k_incorporation.txt",
+      "origin": "SEMANTIC",
+      "subject": "Tenet Healthcare Corporation",
+      "predicate": "was incorporated in",
+      "object": "the State of Nevada",
+      "fact_id": "3328167e-1030-44ab-94cb-1bee3a3e3941",
+      "category": "TP-with-field-error",
+      "gt_id": "GT2",
+      "reason": "date missing where source states 1975"
+    },
+    {
+      "doc": "tenet_10k_incorporation.txt",
+      "origin": "SEMANTIC",
+      "subject": "Tenet Healthcare Corporation",
+      "predicate": "file",
+      "object": "annual, quarterly and current reports, proxy statements and other documents",
+      "fact_id": "711ea709-de52-48ec-9ff9-50a5ee6f5ae7",
+      "category": "OUT_OF_SCOPE",
+      "gt_id": null,
+      "reason": "true, source-grounded, not one of the 3 tracked claim types"
+    },
+    {
+      "doc": "ict_8k_cfo_appointment.txt",
+      "origin": "SEMANTIC",
+      "subject": "Ryan LeBon",
+      "predicate": "was appointed Chief Financial Officer of",
+      "object": "the Company",
+      "fact_id": "ca964c32-d19b-4333-834c-7f123f9aa15e",
+      "category": "TP",
+      "gt_id": "GT3",
+      "reason": "date 2014-01-01 UNRECORDED in frozen artifact; scored correct with caveat"
+    },
+    {
+      "doc": "ict_8k_cfo_appointment.txt",
+      "origin": "SEMANTIC",
+      "subject": "Richard Ransom",
+      "predicate": "continues as President of",
+      "object": "the Company",
+      "fact_id": "0f8faa37-8470-4c7b-a479-fe463d91e19c",
+      "category": "TP",
+      "gt_id": "GT4",
+      "reason": "all scored fields match"
+    },
+    {
+      "doc": "8x8_8k_cfo_appointment.txt",
+      "origin": "SEMANTIC",
+      "subject": "James Sullivan",
+      "predicate": "was appointed Chief Financial Officer of",
+      "object": "8x8, Inc.",
+      "fact_id": "4f9af31b-c8d0-44bd-a184-9bd2fc8f8716",
+      "category": "TP",
+      "gt_id": "GT5",
+      "reason": "all scored fields match"
+    },
+    {
+      "doc": "8x8_8k_cfo_appointment.txt",
+      "origin": "SEMANTIC",
+      "subject": "David Stoll",
+      "predicate": "replacing",
+      "object": "chief financial officer of 8x8, Inc.",
+      "fact_id": "b83f5de0-50d1-4e45-adb5-df10a7507728",
+      "category": "FP",
+      "gt_id": null,
+      "reason": "asserts a tracked role claim with no ground-truth claim for this subject"
+    },
+    {
+      "doc": "msft_def14a_thompson_ceo.txt",
+      "origin": "SEMANTIC",
+      "subject": "Mr. Thompson",
+      "predicate": "is the chief executive officer of",
+      "object": "Virtual Instruments",
+      "fact_id": "8296408d-35fe-4ebf-aa1c-1e363909d194",
+      "category": "TP",
+      "gt_id": "GT6",
+      "reason": "all scored fields match"
+    },
+    {
+      "doc": "msft_def14a_thompson_ceo_verbatim_compound.txt",
+      "origin": "SEMANTIC",
+      "subject": "Mr. Thompson",
+      "predicate": "is the chief executive officer of",
+      "object": "Virtual Instruments",
+      "fact_id": "df3e83b9-cbca-4b7b-ba1e-afad91dbfb5d",
+      "category": "TP",
+      "gt_id": "GT7",
+      "reason": "all scored fields match"
+    },
+    {
+      "doc": "msft_def14a_thompson_ceo_verbatim_compound.txt",
+      "origin": "SEMANTIC",
+      "subject": "Mr. Thompson",
+      "predicate": "has a less-than-10% beneficial interest in",
+      "object": "Virtual Instruments",
+      "fact_id": "52e69693-ac6e-4c12-b80b-5140db6b7602",
+      "category": "OUT_OF_SCOPE",
+      "gt_id": null,
+      "reason": "true, source-grounded, not one of the 3 tracked claim types"
+    }
+  ],
+  "rejections": [
+    {
+      "doc": "apple_10k_2024_cybersecurity.txt",
+      "origin": "SEMANTIC",
+      "subject": "The Company's Head of Corporate Information Security",
+      "predicate": "has overall responsibility for identifying, assessing and managing any material risks from",
+      "object": "cybersecurity threats",
+      "reason": "RejectionReason.UNVERIFIABLE_SOURCE_SPAN",
+      "category": "correctly_rejected"
+    },
+    {
+      "doc": "apple_10k_2024_talent_risk.txt",
+      "origin": "SEMANTIC",
+      "subject": "Chief Executive Officer",
+      "predicate": "is a key personnel",
+      "object": "Chief Executive Officer",
+      "reason": "RejectionReason.SUBJECT_EQUALS_OBJECT",
+      "category": "correctly_rejected"
+    },
+    {
+      "doc": "apple_10k_2024_talent_risk.txt",
+      "origin": "SEMANTIC",
+      "subject": "executive team",
+      "predicate": "is a key personnel",
+      "object": "executive team",
+      "reason": "RejectionReason.SUBJECT_EQUALS_OBJECT",
+      "category": "correctly_rejected"
+    },
+    {
+      "doc": "apple_10k_2024_talent_risk.txt",
+      "origin": "SEMANTIC",
+      "subject": "other highly skilled employees",
+      "predicate": "is a key personnel",
+      "object": "other highly skilled employees",
+      "reason": "RejectionReason.SUBJECT_EQUALS_OBJECT",
+      "category": "correctly_rejected"
+    }
+  ],
+  "metrics": {
+    "RULE": {
+      "TP": 1,
+      "TP_with_field_error": 1,
+      "FP": 0,
+      "OUT_OF_SCOPE": 0,
+      "MISS": 5,
+      "WRONG_REJECTION": 0,
+      "GT_claims": 7,
+      "strict": {
+        "precision": 1.0,
+        "recall": 0.1429,
+        "f1": 0.25
+      },
+      "lenient": {
+        "precision": 1.0,
+        "recall": 0.2857,
+        "f1": 0.4444
+      },
+      "over_extraction_rate": 0.0
+    },
+    "SEMANTIC": {
+      "TP": 6,
+      "TP_with_field_error": 1,
+      "FP": 1,
+      "OUT_OF_SCOPE": 9,
+      "MISS": 0,
+      "WRONG_REJECTION": 0,
+      "GT_claims": 7,
+      "strict": {
+        "precision": 0.8571,
+        "recall": 0.8571,
+        "f1": 0.8571
+      },
+      "lenient": {
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333
+      },
+      "over_extraction_rate": 0.5294
+    },
+    "HYBRID_raw": {
+      "TP": 7,
+      "TP_with_field_error": 2,
+      "FP": 1,
+      "OUT_OF_SCOPE": 9,
+      "MISS": 0,
+      "WRONG_REJECTION": 0,
+      "GT_claims": 7,
+      "strict": {
+        "precision": 0.875,
+        "recall": 0.7778,
+        "f1": 0.8235
+      },
+      "lenient": {
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1": 0.9474
+      },
+      "over_extraction_rate": 0.4737
+    },
+    "HYBRID_dedup": {
+      "TP": 6,
+      "TP_with_field_error": 2,
+      "FP": 1,
+      "OUT_OF_SCOPE": 9,
+      "MISS": 0,
+      "WRONG_REJECTION": 0,
+      "GT_claims": 7,
+      "strict": {
+        "precision": 0.8571,
+        "recall": 0.75,
+        "f1": 0.8
+      },
+      "lenient": {
+        "precision": 0.8889,
+        "recall": 1.0,
+        "f1": 0.9412
+      },
+      "over_extraction_rate": 0.5
+    }
+  },
+  "date_caveat": "Frozen record stores no effective_from_text/effective_from. Tenet scored TP-with-field-error from the plan's documented Step 13 raw output; ICT and 8x8 dates UNRECORDED and scored correct. See sensitivity below.",
+  "sensitivity_8x8_date_asserted": {
+    "HYBRID_dedup": {
+      "TP": 5,
+      "TP_with_field_error": 3,
+      "FP": 1,
+      "OUT_OF_SCOPE": 9,
+      "MISS": 0,
+      "WRONG_REJECTION": 0,
+      "GT_claims": 7,
+      "strict": {
+        "precision": 0.8333,
+        "recall": 0.625,
+        "f1": 0.7143
+      },
+      "lenient": {
+        "precision": 0.8889,
+        "recall": 1.0,
+        "f1": 0.9412
+      },
+      "over_extraction_rate": 0.5
+    }
+  }
+}

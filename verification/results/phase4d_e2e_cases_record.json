@@ -1,0 +1,239 @@
+{
+  "neo4j": "neo4j-community-4.4.44",
+  "cases": [
+    {
+      "case": "A_new_fact",
+      "files": [
+        "case_a_new_fact.txt"
+      ],
+      "facts": 1,
+      "fact_triples": [
+        [
+          "Company A",
+          "is headquartered in",
+          "Austin, Texas",
+          "2026-12-20T05:34:24.372027+00:00"
+        ]
+      ],
+      "contradictions": [],
+      "resolutions": [],
+      "stage6": {
+        "facts_written": 1,
+        "sources_written": 1,
+        "contradictions_written": 0,
+        "authority_assessments_written": 0,
+        "resolutions_written": 0,
+        "status": "COMMITTED"
+      },
+      "graph": {}
+    },
+    {
+      "case": "B_headquarters_update",
+      "files": [
+        "case_b_headquarters_update_v1.txt",
+        "case_b_headquarters_update_v2.txt"
+      ],
+      "facts": 2,
+      "fact_triples": [
+        [
+          "Company B",
+          "is headquartered in",
+          "Denver, Colorado",
+          "2026-12-20T05:34:28.343977+00:00"
+        ],
+        [
+          "Company B",
+          "is headquartered in",
+          "Miami, Florida",
+          "2026-12-20T05:34:28.344082+00:00"
+        ]
+      ],
+      "contradictions": [
+        {
+          "type": "TEMPORAL_OVERLAP",
+          "facts": [
+            "05bda63b-d04c-457a-9bda-b17cddf5b5b2",
+            "3e0c3d59-fc33-40ea-a264-291d115ee158"
+          ]
+        }
+      ],
+      "resolutions": [
+        {
+          "outcome": "UNRESOLVED",
+          "winner": null,
+          "superseded": []
+        }
+      ],
+      "stage6": {
+        "facts_written": 2,
+        "sources_written": 2,
+        "contradictions_written": 1,
+        "authority_assessments_written": 2,
+        "resolutions_written": 1,
+        "status": "COMMITTED"
+      },
+      "graph": {
+        "facts": 2,
+        "contradictions": 1,
+        "resolutions": 1,
+        "supersedes_edges": 0
+      }
+    },
+    {
+      "case": "C_conflict_two_sources",
+      "files": [
+        "case_c_conflict_source_1.txt",
+        "case_c_conflict_source_2.txt"
+      ],
+      "facts": 2,
+      "fact_triples": [
+        [
+          "John Carter",
+          "is the Chief Executive Officer of",
+          "Company C",
+          "2026-12-20T05:34:28.478565+00:00"
+        ],
+        [
+          "Priya Nair",
+          "is the Chief Executive Officer of",
+          "Company C",
+          "2026-12-20T05:34:28.478651+00:00"
+        ]
+      ],
+      "contradictions": [
+        {
+          "type": "TEMPORAL_OVERLAP",
+          "facts": [
+            "a7d19fc6-9adb-4186-8017-fed30253b7fc",
+            "e8d4ae90-d8ea-4666-9d16-3760202c39be"
+          ]
+        }
+      ],
+      "resolutions": [
+        {
+          "outcome": "UNRESOLVED",
+          "winner": null,
+          "superseded": []
+        }
+      ],
+      "stage6": {
+        "facts_written": 2,
+        "sources_written": 2,
+        "contradictions_written": 1,
+        "authority_assessments_written": 2,
+        "resolutions_written": 1,
+        "status": "COMMITTED"
+      },
+      "graph": {
+        "facts": 2,
+        "contradictions": 1,
+        "resolutions": 1,
+        "supersedes_edges": 0
+      }
+    },
+    {
+      "case": "D_cfo_appointment_update",
+      "files": [
+        "case_d_cfo_v1.txt",
+        "case_d_cfo_v2.txt"
+      ],
+      "facts": 2,
+      "fact_triples": [
+        [
+          "John Smith",
+          "was appointed Chief Financial Officer of",
+          "Company A",
+          "2025-03-01T00:00:00+00:00"
+        ],
+        [
+          "Jane Doe",
+          "was appointed Chief Financial Officer of",
+          "Company A",
+          "2025-07-01T00:00:00+00:00"
+        ]
+      ],
+      "contradictions": [
+        {
+          "type": "TEMPORAL_OVERLAP",
+          "facts": [
+            "9092d107-01d0-4c13-9257-61ef627e70bb",
+            "c73cdf15-c53a-4f63-8540-10d2b0560390"
+          ]
+        }
+      ],
+      "resolutions": [
+        {
+          "outcome": "UNRESOLVED",
+          "winner": null,
+          "superseded": []
+        }
+      ],
+      "stage6": {
+        "facts_written": 2,
+        "sources_written": 2,
+        "contradictions_written": 1,
+        "authority_assessments_written": 2,
+        "resolutions_written": 1,
+        "status": "COMMITTED"
+      },
+      "graph": {
+        "facts": 2,
+        "contradictions": 1,
+        "resolutions": 1,
+        "supersedes_edges": 0
+      }
+    },
+    {
+      "case": "E_winner_supersession",
+      "files": [
+        "case_e_winner_supersession_v1.txt",
+        "case_e_winner_supersession_v2.txt"
+      ],
+      "facts": 2,
+      "fact_triples": [
+        [
+          "Company X",
+          "is headquartered in",
+          "Denver, Colorado",
+          "2026-12-20T05:34:28.722788+00:00"
+        ],
+        [
+          "Company X",
+          "is headquartered in",
+          "Miami, Florida",
+          "2026-12-20T05:34:28.722879+00:00"
+        ]
+      ],
+      "contradictions": [
+        {
+          "type": "TEMPORAL_OVERLAP",
+          "facts": [
+            "abde5d10-fd94-4f1c-bb71-7a6ea71b2748",
+            "bdf8a20f-6b1f-4072-a986-efb4e6b86e02"
+          ]
+        }
+      ],
+      "resolutions": [
+        {
+          "outcome": "UNRESOLVED",
+          "winner": null,
+          "superseded": []
+        }
+      ],
+      "stage6": {
+        "facts_written": 2,
+        "sources_written": 2,
+        "contradictions_written": 1,
+        "authority_assessments_written": 2,
+        "resolutions_written": 1,
+        "status": "COMMITTED"
+      },
+      "graph": {
+        "facts": 2,
+        "contradictions": 1,
+        "resolutions": 1,
+        "supersedes_edges": 0
+      }
+    }
+  ]
+}
